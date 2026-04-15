@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:title="@string/home"
+        android:icon="@drawable/ic_home" />
+    <item
+        android:id="@+id/newTripFragment"
+        android:title="@string/nuovo"
+        android:icon="@drawable/ic_add" />
+    <item
+        android:id="@+id/tripListFragment"
+        android:title="@string/viaggi"
+        android:icon="@drawable/ic_list" />
+    <item
+        android:id="@+id/mapFragment"
+        android:title="@string/mappa"
+        android:icon="@drawable/ic_map" />
+    <item
+        android:id="@+id/statisticheFragment"
+        android:icon="@drawable/ic_bar_chart"
+        android:title="Statistiche" />
+</menu>

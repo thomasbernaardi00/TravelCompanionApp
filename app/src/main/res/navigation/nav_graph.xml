@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.travelcompanion.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- Nuovo viaggio -->
+    <fragment
+        android:id="@+id/newTripFragment"
+        android:name="com.example.travelcompanion.NewTripFragment"
+        android:label="Nuovo"
+        tools:layout="@layout/fragment_new_trip">
+    <argument
+        android:name="tripId"
+        app:argType="long"
+        android:defaultValue="0L" />
+
+    </fragment>
+
+
+
+    <!-- Lista viaggi -->
+    <fragment
+        android:id="@+id/tripListFragment"
+        android:name="com.example.travelcompanion.TripListFragment"
+        android:label="Viaggi"
+        tools:layout="@layout/fragment_trip_list" />
+    <action
+        android:id="@+id/action_tripListFragment_to_tripDetailFragment"
+        app:destination="@id/tripDetailFragment" />
+    <action
+        android:id="@+id/action_tripListFragment_to_newTripFragment"
+        app:destination="@id/newTripFragment" />
+
+    <!-- Mappa -->
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.example.travelcompanion.MapFragment"
+        android:label="Mappa"
+        tools:layout="@layout/fragment_map">
+        <argument
+            android:name="tripId"
+            app:argType="long"
+            android:defaultValue="0L" />
+    </fragment>
+
+    <!--Statistiche-->
+    <fragment
+        android:id="@+id/statisticheFragment"
+        android:name="com.example.travelcompanion.StatisticheFragment"
+        android:label="Statistiche"
+        tools:layout="@layout/fragment_statistiche" />
+
+
+    <!-- dettagli viaggio -->
+    <fragment
+        android:id="@+id/tripDetailFragment"
+        android:name="com.example.travelcompanion.TripDetailFragment"
+        android:label="Dettagli viaggio"
+        tools:layout="@layout/fragment_trip_detail">
+
+        <argument
+            android:name="tripId"
+            app:argType="long" />
+
+        <action
+            android:id="@+id/action_tripDetailFragment_to_mapFragment"
+            app:destination="@id/mapFragment" />
+
+        <action
+            android:id="@+id/action_tripDetailFragment_to_newTripFragment"
+            app:destination="@id/newTripFragment" />
+
+        <action
+            android:id="@+id/action_tripDetailFragment_to_photoGalleryFragment"
+            app:destination="@id/photoGalleryFragment" />
+
+    </fragment>
+
+    <!-- Galleria -->
+    <fragment
+        android:id="@+id/photoGalleryFragment"
+        android:name="com.example.travelcompanion.PhotoGalleryFragment"
+        android:label="Galleria foto"
+        tools:layout="@layout/fragment_photo_gallery">
+
+        <argument
+            android:name="tripId"
+            app:argType="long" />
+
+    </fragment>
+
+    <!--Paqgina per luoghi preferiti-->
+    <fragment
+        android:id="@+id/userPoiFragment"
+        android:name="com.example.travelcompanion.ui.UserPoiFragment"
+        android:label="Punti di Interesse"
+        tools:layout="@layout/fragment_user_poi" />
+
+</navigation>

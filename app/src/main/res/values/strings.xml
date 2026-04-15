@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">TravelCompanion</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="home">Home</string>
+    <string name="nuovo">Nuovo</string>
+    <string name="viaggi">Viaggi</string>
+    <string name="mappa">Mappa</string>
+    <string name="open_calendar">Apri calendario</string>
+    <string-array name="trip_types_create">
+        <item>Locale</item>
+        <item>Gita</item>
+        <item>Multi</item>
+    </string-array>
+    <string-array name="trip_types_filter">
+        <item>Tutti</item>
+        <item>Locale</item>
+        <item>Gita</item>
+        <item>Multi</item>
+    </string-array>
+    <string-array name="filtro_periodi">
+        <item>Tutti i mesi</item>
+        <item>Ultimo mese</item>
+    </string-array>
+</resources>
